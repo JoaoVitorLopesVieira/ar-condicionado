@@ -1,0 +1,6 @@
+{
+  "name": "IMPERATTO CLIMATIZAÇÃO",
+  "description": "Serviços especializados em higienização de ar-condicionado, lavagem de placas solares e limpeza de caixas d'água em Arinos/MG e região. Orçamento rápido pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
